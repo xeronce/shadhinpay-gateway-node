@@ -1,0 +1,61 @@
+{
+  "name": "@xeronce/shadhinpay-gateway-node",
+  "version": "1.0.0",
+  "description": "Official Node.js & TypeScript server SDK for ShadhinPay Payment Gateway (Node.js, Next.js, Express, NestJS, Shopify Hydrogen)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Tazim Hossain <tazim@xeronce.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xeronce/shadhinpay-gateway-node.git"
+  },
+  "homepage": "https://github.com/xeronce/shadhinpay-gateway-node#readme",
+  "bugs": {
+    "url": "https://github.com/xeronce/shadhinpay-gateway-node/issues"
+  },
+  "keywords": [
+    "shadhinpay",
+    "payment-gateway",
+    "bangladesh",
+    "bkash",
+    "nagad",
+    "shopify",
+    "headless-shopify",
+    "nextjs",
+    "node",
+    "typescript",
+    "sdk"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0"
+  }
+}
