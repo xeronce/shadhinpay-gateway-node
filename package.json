@@ -1,5 +1,5 @@
 {
-  "name": "@xeronce/shadhinpay-gateway-node",
+  "name": "shadhinpay-gateway-node",
   "version": "1.0.0",
   "description": "Official Node.js & TypeScript server SDK for ShadhinPay Payment Gateway (Node.js, Next.js, Express, NestJS, Shopify Hydrogen)",
   "type": "module",

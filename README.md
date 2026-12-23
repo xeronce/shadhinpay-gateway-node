@@ -1,4 +1,4 @@
-# @xeronce/shadhinpay-gateway-node
+# shadhinpay-gateway-node
 
 Official Node.js & TypeScript server SDK for **ShadhinPay Payment Gateway**.
 
@@ -12,7 +12,7 @@ Zero runtime dependencies — built on standard `fetch` and Web Crypto (`crypto.
 ## Installation
 
 ```bash
-npm install @xeronce/shadhinpay-gateway-node
+npm install shadhinpay-gateway-node
 ```
 
 ---
@@ -32,7 +32,7 @@ SHADHINPAY_GATEWAY_BASE_URL=https://request.shadhinpay.com
 Initialize the client (reads `process.env.SHADHINPAY_GATEWAY_*` automatically, or pass explicit config):
 
 ```ts
-import { ShadhinpayGateway } from '@xeronce/shadhinpay-gateway-node';
+import { ShadhinpayGateway } from 'shadhinpay-gateway-node';
 
 // Reads from process.env automatically
 const shadhinpay = new ShadhinpayGateway();
@@ -123,7 +123,7 @@ const isValid = await shadhinpay.verifyWebhookSignature(
 ```ts
 // app/api/shadhinpay/webhook/route.ts
 import { NextRequest, NextResponse } from 'next/server';
-import { ShadhinpayGateway, ShadhinpayGatewayError } from '@xeronce/shadhinpay-gateway-node';
+import { ShadhinpayGateway, ShadhinpayGatewayError } from 'shadhinpay-gateway-node';
 
 const shadhinpay = new ShadhinpayGateway();
 
@@ -151,7 +151,7 @@ export async function POST(req: NextRequest) {
 
 ```ts
 import express from 'express';
-import { ShadhinpayGateway } from '@xeronce/shadhinpay-gateway-node';
+import { ShadhinpayGateway } from 'shadhinpay-gateway-node';
 
 const app = express();
 const shadhinpay = new ShadhinpayGateway();
@@ -234,7 +234,7 @@ await fetch(`https://${process.env.SHOPIFY_STORE_DOMAIN}/admin/api/2025-01/graph
 npm install
 npm run typecheck
 npm run build
-npm publish --access public
+npm publish
 ```
 
 ## License
